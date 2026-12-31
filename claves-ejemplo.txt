@@ -1,0 +1,10 @@
+# Copiá este archivo con el nombre .env y completá las dos claves. El .env no se sube a GitHub.
+METACULUS_TOKEN=
+GEMINI_API_KEY=
+
+# Opcionales (si no los tocás, usa estos valores)
+# GEMINI_MODELOS=gemini-3.5-flash,gemini-3-flash-preview,gemini-2.5-flash
+# GEMINI_MODELOS_BUSQUEDA=gemini-2.5-flash,gemini-2.5-flash-lite
+# GEMINI_PAUSA_SEGUNDOS=7
+# PRONOSTICOS_POR_PREGUNTA=3
+# MAX_PREGUNTAS_POR_CORRIDA=8
